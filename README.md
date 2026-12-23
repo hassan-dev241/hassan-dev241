@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Hassan Faraj 👋
 
-<!--
-**hassan-dev241/hassan-dev241** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer & Communication Engineering graduate from Lebanon, building with Python and learning AI & Machine Learning.
+I enjoy turning data into insights and also do front-end work, with a strong interest in cybersecurity.
 
-Here are some ideas to get you started:
+### 🎯 Target role
+Junior Machine Learning / Data Science Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Main tools
+Python · Jupyter Notebook · scikit-learn · pandas · NumPy · JavaScript · HTML/CSS · Git & GitHub
+
+### 🚀 Featured projects
+- [Unsupervised Learning Capstone](https://github.com/hassan-dev241/Unsupervised_Learning_Capstone): clustering and pattern discovery on real data
+- [Movie Recommendation](https://github.com/hassan-dev241/Movie_Recommendation): a recommender system for suggesting movies
+- [Supervised Machine Learning](https://github.com/hassan-dev241/Supervised_Machine_Learning): classification and regression models built with scikit-learn
